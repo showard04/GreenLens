@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Greenlens - Take Action">
+    <meta name="author" content="Greenlens">
+    <title>Greenlens - Take Action</title>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css' rel='stylesheet' />
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+    .grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    }
+    .member {
+    width: 160px;
+    }
+    .member img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    }
+    .member h3 {
+    margin: 10px 0 5px;
+    font-size: 1.1em;
+    color: #003366;
+    }
+    .member p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #555;
+    }
+</style>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Greenlens</h1>
+            <div class="nav-links">
+                <a href="index.html">Map View</a>
+                <a href="issues.html">Issues</a>
+                <a href="take-action.html" class="active">Take Action</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Take Action Section -->
+        <section style="max-width: 800px; margin: 4rem auto 0 auto; padding: 2rem; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+            <h2>Take Action for a Greener Future</h2>
+            <p>Get involved and help address environmental issues in your community. Here are some ways you can make a difference:</p>
+            <ul style="margin-top: 1.5rem;">
+                <li>Join or organize a local cleanup event.</li>
+                <li>Advocate for better recycling and waste management policies.</li>
+                <li>Support or volunteer with environmental organizations.</li>
+                <li>Reduce your carbon footprint by using public transport or cycling.</li>
+                <li>Plant trees and support urban greening initiatives.</li>
+            </ul>
+        </section>
+        <!-- Local Officials Section -->
+                 <section style="max-width: 1100px; margin: 3rem auto 2rem auto; padding: 2rem; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+            <h2 style="text-align:center; font-size:2.2rem; margin-bottom:0.5rem;">Your Local Officials</h2>
+            <p style="text-align:center; margin-bottom:2.5rem;">See which officials you need to contact to protect your passions.</p>
+            <div class="officials-grid" style="display:grid; grid-template-columns:repeat(4,1fr); gap:2.5rem 1.5rem; justify-items:center;">
+                <div class="official-card" style="text-align:center;">
+                    <img src="https://cmg-cmg-tv-10090-prod.cdn.arcpublishing.com/resizer/UYF3LMRKGY6eH-TSkakCDbPUimA=/1600x0/filters:format(jpg):quality(70)/cloudfront-us-east-1.images.arcpublishing.com/cmg/XKTB3RJMPJFFRNKPAILBPJ2XJU.jpg" alt="Nikkita Oliver" style="width:120px; height:120px; border-radius:50%; object-fit:cover; margin-bottom:1rem;">
+                    <div style="font-weight:700;">Nikkita Oliver</div>
+                    <div style="font-size:0.98rem;">Circular Economy and Climate Action</div>
+                    <div style="font-size:0.95rem;">(206) 256-5158</div>
+                    <a href="mailto:OSE@seattle.gov" style="font-size:0.95rem; color:#222; text-decoration:underline;">OSE@seattle.gov</a>
+                </div>
+                <div class="official-card" style="text-align:center;">
+                    <img src="https://rhs4racialequity.org/wp-content/uploads/2021/06/harrellheadshot2-2048x1365.jpg" alt="Bruce Harrell" style="width:120px; height:120px; border-radius:50%; object-fit:cover; margin-bottom:1rem;">
+                    <div style="font-weight:700;">Bruce Harrell</div>
+                    <div style="font-size:0.98rem;">Mayor</div>
+                    <div style="font-size:0.95rem;">(206) 256-5158</div>
+                    <a href="mailto:OSE@seattle.gov" style="font-size:0.95rem; color:#222; text-decoration:underline;">OSE@seattle.gov</a>
+                </div>
+                <div class="official-card" style="text-align:center;">
+                    <img src="https://seattlemedium.com/wp-content/uploads/2023/02/Page-3-pic-Rob-Saka-Headshot-696x452.jpg" alt="Rob Saka" style="width:120px; height:120px; border-radius:50%; object-fit:cover; margin-bottom:1rem;">
+                    <div style="font-weight:700;">Rob Saka</div>
+                    <div style="font-size:0.98rem;">Councilmember District 1</div>
+                    <div style="font-size:0.95rem;">(206) 256-5158</div>
+                    <a href="mailto:OSE@seattle.gov" style="font-size:0.95rem; color:#222; text-decoration:underline;">OSE@seattle.gov</a>
+                </div>
+                <div class="official-card" style="text-align:center;">
+                    <img src="https://www.theurbanist.org/wp-content/uploads/2025/01/IMG_1940-1024x759.jpg" alt="Mark Solomon" style="width:120px; height:120px; border-radius:50%; object-fit:cover; margin-bottom:1rem;">
+                    <div style="font-weight:700;">Mark Solomon</div>
+                    <div style="font-size:0.98rem;">Councilmember District 2</div>
+                    <div style="font-size:0.95rem;">(206) 256-5158</div>
+                    <a href="mailto:OSE@seattle.gov" style="font-size:0.95rem; color:#222; text-decoration:underline;">OSE@seattle.gov</a>
+                </div>
+                <div class="official-card" style="text-align:center;">
+                    <img src="https://seattlemedium.com/wp-content/uploads/2022/02/Seattle-City-Attorney-Ann-Davison.jpg" alt="Ann Davis" style="width:120px; height:120px; border-radius:50%; object-fit:cover; margin-bottom:1rem;">
+                    <div style="font-weight:700;">Ann Davis</div>
+                    <div style="font-size:0.98rem;">City Attorney</div>
+                    <div style="font-size:0.95rem;">(206) 256-5158</div>
+                    <a href="mailto:OSE@seattle.gov" style="font-size:0.95rem; color:#222; text-decoration:underline;">OSE@seattle.gov</a>
+                </div>
+                <div class="official-card" style="text-align:center;">
+                    <img src="https://www.seattle.gov/images/Departments/Court/Individual%20Judges/Crawford-Willis.jpg" alt="Anita Crawford-Willis" style="width:120px; height:120px; border-radius:50%; object-fit:cover; margin-bottom:1rem;">
+                    <div style="font-weight:700;">Anita Crawford-Willis</div>
+                    <div style="font-size:0.98rem;">Presiding Judge</div>
+                    <div style="font-size:0.95rem;">(206) 256-5158</div>
+                    <a href="mailto:OSE@seattle.gov" style="font-size:0.95rem; color:#222; text-decoration:underline;">OSE@seattle.gov</a>
+                </div>
+                <div class="official-card" style="text-align:center;">
+                    <img src="https://th.bing.com/th/id/OIP.kf1ijUxbwROx1xZ8PHxfFwAAAA?r=0&rs=1&pid=ImgDetMain" alt="Damon Shadid" style="width:120px; height:120px; border-radius:50%; object-fit:cover; margin-bottom:1rem;">
+                    <div style="font-weight:700;">Damon Shadid</div>
+                    <div style="font-size:0.98rem;">Assistant Presiding Judge</div>
+                    <div style="font-size:0.95rem;">(206) 256-5158</div>
+                    <a href="mailto:OSE@seattle.gov" style="font-size:0.95rem; color:#222; text-decoration:underline;">OSE@seattle.gov</a>
+                </div>
+                <div class="official-card" style="text-align:center;">
+                    <img src="https://seattlemedium.com/wp-content/uploads/2022/12/local-pic-faye-chess-748x486-1-696x452.jpg" alt="Faye Chess" style="width:120px; height:120px; border-radius:50%; object-fit:cover; margin-bottom:1rem;">
+                    <div style="font-weight:700;">Faye Chess</div>
+                    <div style="font-size:0.98rem;">Judge</div>
+                    <div style="font-size:0.95rem;">(206) 256-5158</div>
+                    <a href="mailto:OSE@seattle.gov" style="font-size:0.95rem; color:#222; text-decoration:underline;">OSE@seattle.gov</a>
+                </div>
+            </div>
+
+            <div style="text-align:center; margin-top:2rem;">
+                <p>Still can't find your elected officials? Find them here.</p>
+                <a href="https://www.usa.gov/local-governments" target="_blank" class="contact-btn" style="display:inline-block; padding:0.75rem 2rem; background:var(--secondary-color); color:white; border-radius:6px; text-decoration:none; font-weight:600; font-size:1rem; margin-top:1rem;">
+                    Find your local officials here
+                </a>
+            </div>
+        </section>
+
+         <!-- Feedback Section -->
+        <section style="max-width: 800px; margin: 2rem auto; padding: 2rem; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+            <div style="text-align: center;">
+            <h2>Send Us Your Thoughts</h2>
+            <p>We value your feedback and ideas. Share your thoughts with us below:</p>
+            </div>
+            <form id="feedbackForm" style="display:flex; flex-direction:column; gap:1rem;">
+            <label for="userEmail" style="font-weight:600;">Your Email:</label>
+            <input type="email" id="userEmail" name="userEmail" placeholder="you@example.com" style="padding:0.5rem; border-radius:4px; border:1px solid #ccc;">
+
+            <label for="userMessage" style="font-weight:600;">Your Message:</label>
+            <textarea id="userMessage" name="userMessage" rows="5" required style="padding:0.5rem; border-radius:4px; border:1px solid #ccc;"></textarea>
+
+            <button type="submit" style="margin: 0 auto; display: block; padding:0.6rem 1.5rem; background:var(--secondary-color); color:white; border:none; border-radius:5px; font-weight:600; cursor:pointer;">Send Message</button>
+            <div id="feedbackStatus" style="margin-top:0.5rem; color:green; text-align:center;"></div>
+            </form>
+            <script>
+            document.getElementById('feedbackForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                // Send email using mailto to your personal email address
+                const email = document.getElementById('userEmail').value.trim();
+                const message = document.getElementById('userMessage').value.trim();
+                if (email && message) {
+                const subject = encodeURIComponent('Greenlens Feedback');
+                const body = encodeURIComponent(`From: ${email}\n\n${message}`);
+                // Replace with your personal email address below
+                window.location.href = `mailto:georgeajohnson7@gmail.com?subject=${subject}&body=${body}`;
+                }
+                document.getElementById('feedbackStatus').textContent = "Thank you for your feedback!";
+                this.reset();
+            });
+            </script>
+         </section>
+        <section style="max-width: 800px; margin: 2rem auto; padding: 2rem; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+            <div style="text-align:center;">
+                <h2>Donate to local charities</h2>
+                <p>Reach out to your local charities and organizations that are working towards environmental sustainability. Your contributions can help fund projects that make a real difference in your community.</p>
+                <a href="https://greatnonprofits.org/city/yourcity/yourstate/environment" target="_blank" class="contact-btn" style="display:inline-block; padding:0.75rem 2rem; background:var(--secondary-color); color:white; border-radius:6px; text-decoration:none; font-weight:600; font-size:1rem; margin-top:1rem;">Donate Now</a>
+            </div>
+        </section>
+    <footer>
+        <p>&copy; 2025 Greenlens. Making environmental awareness accessible.</p>
+    </footer>
+    </main> 
+</body>
+</html>
